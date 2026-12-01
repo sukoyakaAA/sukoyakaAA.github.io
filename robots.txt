@@ -1,0 +1,37 @@
+# 暮らしの買い時ナビ（https://sukoyakaaa.github.io/kaidoki-navi/）
+# 検索して出典としてリンクしてくれるAI・検索エンジンは歓迎します。
+# 学習のためだけに読み込むクローラーはお断りします。
+
+# --- 学習用クローラー（お断り） ---
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+# --- 検索・紹介するAIと検索エンジン（歓迎） ---
+User-agent: *
+Allow: /
+
+Sitemap: https://sukoyakaaa.github.io/kaidoki-navi/sitemap.xml
